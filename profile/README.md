@@ -83,6 +83,12 @@ Bug reports, hardware test results, and pull requests are welcome in the individ
 repositories. For project-wide questions or ideas, such as a protocol you would like to see covered,
 open an issue here.
 
+## Supporting the project
+
+These components are free and open source, and they will stay that way. If they save you time and
+you would like to help keep the work going, you can sponsor the project on [GitHub
+Sponsors](https://github.com/sponsors/bibach). Bug reports and test results help just as much.
+
 ## Acknowledgments
 
 - The [ESPHome](https://esphome.io) project and its contributors.
