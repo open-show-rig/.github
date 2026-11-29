@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest a new feature, transport, or protocol.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. The more concrete the real-world use case, the easier it is to design well.
+  - type: textarea
+    id: use_case
+    attributes:
+      label: What are you trying to do?
+      description: Describe the rig or job (devices, protocols, software involved), not just the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to see?
+      description: A sketch of the YAML you'd expect to write is very helpful.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do today?
+      description: Workarounds, other tools, or alternatives you considered.
+  - type: dropdown
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - I can test on real hardware
+        - I can contribute code or docs
+        - I'm just suggesting for now
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues and discussions for this idea.
+          required: true

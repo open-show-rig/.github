@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  # Only valid once Discussions are enabled for the organization (see setup notes).
+  - name: Questions and ideas
+    url: https://github.com/orgs/open-show-rig/discussions
+    about: Ask how to configure something, share a rig, or float an idea before filing an issue.
+  - name: ESPHome community (Discord)
+    url: https://discord.gg/KhAMKrd
+    about: General ESPHome questions (YAML, flashing, networking) are best answered by the wider ESPHome community.

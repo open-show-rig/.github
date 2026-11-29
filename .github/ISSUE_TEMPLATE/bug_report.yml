@@ -1,0 +1,75 @@
+name: Bug report
+description: Something doesn't work as documented, crashes, or misbehaves.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. For setup help or "how do I..." questions, please use Discussions instead.
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues and didn't find this one.
+          required: true
+        - label: I removed secrets (Wi-Fi passwords, API keys, OTA passwords) from any YAML and logs I'm pasting.
+          required: true
+  - type: input
+    id: component_version
+    attributes:
+      label: Component version
+      description: Release tag, branch, or commit from your `external_components` entry.
+      placeholder: "v0.1.0, main, or a commit hash"
+    validations:
+      required: true
+  - type: input
+    id: esphome_version
+    attributes:
+      label: ESPHome version
+      placeholder: "e.g. 2026.11.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: framework
+    attributes:
+      label: Framework
+      options:
+        - ESP-IDF
+        - Arduino
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Chip / board
+      description: Include the connected hardware if relevant (MIDI interface, DMX converter, iPad app, etc.).
+      placeholder: "e.g. ESP32-S3 DevKitC, connected to ..."
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: yaml
+    attributes:
+      label: Relevant YAML configuration
+      render: yaml
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: "Device logs around the problem. Set the logger level to DEBUG if you can."
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Network layout, other devices on the rig, how often it happens, what you already tried.
