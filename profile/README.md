@@ -81,7 +81,7 @@ frameworks (ESP-IDF or Arduino) each one supports.
 
 Bug reports, hardware test results, and pull requests are welcome in the individual component
 repositories. For project-wide questions or ideas, such as a protocol you would like to see covered,
-open an issue here.
+please post in [Discussions](https://github.com/orgs/open-show-rig/discussions).
 
 ## Supporting the project
 
