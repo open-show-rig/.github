@@ -29,8 +29,8 @@ ESPHome core.
   one monolith with every feature compiled in.
 - **Real-world tested.** These components were built for working rigs (gigging bands, live
   lighting), not just bench demos.
-- **Standard ESPHome idioms.** YAML configuration, existing ESPHome components (`uart`, `socket`,
-  `mdns`, BLE, and so on) reused wherever possible, and few (ideally no) external dependencies.
+- **Standard ESPHome idioms.** YAML configuration, existing ESPHome components (`uart`, `tinyusb`,
+  BLE, `socket`, `mdns`, and so on) reused wherever possible, and few (ideally no) external dependencies.
 
 ## Components
 
@@ -43,8 +43,8 @@ transports you use.
 |---|---|---|
 | [`esphome-midi`](https://github.com/open-show-rig/esphome-midi) | Core MIDI component: message parsing and generation, routing, and a virtual port. The foundation the transports build on. | Beta |
 | [`esphome-midi-uart`](https://github.com/open-show-rig/esphome-midi-uart) | Classic serial MIDI (e.g., 5-pin DIN) over UART, input and output. | Beta |
-| `esphome-midi-usb` | USB MIDI device (peripheral) mode via TinyUSB. | Planned |
-| `esphome-midi-ble` | BLE-MIDI, including pairing and bonding support for iPads and other hosts. | Planned |
+| [`esphome-midi-usb`](https://github.com/open-show-rig/esphome-midi-usb) | USB MIDI device (peripheral) mode via TinyUSB, with up to 16 virtual cables. | Beta |
+| [`esphome-midi-ble`](https://github.com/open-show-rig/esphome-midi-ble) | BLE-MIDI server (peripheral) and client (central), including pairing and bonding support for iPads and other hosts. | Beta |
 | `esphome-midi-usb-host` | USB MIDI host mode, for interfacing with USB MIDI adapters. | Planned |
 | `esphome-midi-rtp` | Apple MIDI / RTP-MIDI over the network. | Planned |
 | `esphome-midi-net` | Network MIDI 2.0 over the network (MMA standard). | Planned |
